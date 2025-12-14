@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+}
+
+.big-container {
+    width: 350px;
+    padding: 30px;
+    background-color: aliceblue;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0.1);
+}
+
+.big-container h2 {
+    font-size: 26px ;
+    color: blue;
+    margin-bottom: 5px;
+}
+
+.big-container p {
+    font-size: 14px ;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.input-container {
+text-align: left;
+color: black;
+margin-bottom: 18px;
+}
+
+.input-container label {
+    font: 14px;
+    color: black;
+}
+
+.input-container input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: 1px solid #999;
+    transform: 0.3s ease;
+}
+
+.input-container input:focus{
+    border-color: rgb(20, 20, 209);
+    outline: none;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: blue;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+button:hover {
+    background-color: rgb(3, 3, 86);
+}
+
+
+.links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.links a {
+    font-size: 12px;
+    color: red;
+    text-decoration: none;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
